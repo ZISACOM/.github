@@ -1,4 +1,4 @@
-# ZISACOM (ZISA Technologies Inc.)
+# ZISACOM
 
 **Trusted in Fiber Optics & FTTx Solutions Since 2004** — Supporting **1,150+ ISPs, telecom operators, and enterprise networks** across **40+ countries**.
 
@@ -15,9 +15,11 @@
 
 ---
 
-## Featured Documentation
+## Featured Technical Documentation
 
-- **[OP151XGS-XGSPON-Docs](https://github.com/ZISACOM/OP151XGS-XGSPON-Docs)** — Deployment guides, 8311 firmware notes, MikroTik / Ubiquiti / pfSense compatibility, and troubleshooting for the OP151XGS XGS-PON ONU SFP+ stick.
+- **[OP151XGS-XGSPON-Docs](https://github.com/ZISACOM/OP151XGS-XGSPON-Docs)** — XGS-PON ONU SFP+ stick deployment guides, 8311 firmware notes, MikroTik / Ubiquiti / pfSense compatibility & troubleshooting.
+- **[Copper-Coax-Broadband-Docs](https://github.com/ZISACOM/Copper-Coax-Broadband-Docs)** — Technical guides for **GHN381** G.hn SFP (2 Gbps over phone lines/coax) and **G2502 / G2504 / G2508** SHDSL.bis EFM modems (2/4/8-Wire symmetrical Ethernet over copper).
+- **[OT30-OTDR-Fiber-Testing-Docs](https://github.com/ZISACOM/OT30-OTDR-Fiber-Testing-Docs)** — Field testing guides, FTTx optical budget reference, and troubleshooting workflows for the **OT30** multifunction OTDR fiber tester.
 
 ---
 
@@ -29,4 +31,4 @@
 - 📘 **Facebook**: [Zisacom](https://www.facebook.com/zisacom)
 - 🐦 **X (Twitter)**: [@zisacom](https://x.com/zisacom)
 - 🤖 **Reddit**: [u/ZISACOM_com](https://www.reddit.com/user/ZISACOM_com/)
-- 💬 **WhatsApp / Technical Support**: [+86 138-1063-0339](https://wa.me/8613810630339) · `info@zisacom.com`
+- 📧 **Email**: `info@zisacom.com` · 💬 **WhatsApp**: [+86 138-1063-0339](https://wa.me/8613810630339)
